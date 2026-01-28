@@ -1,0 +1,5 @@
+Vector databases store high-dimensional embeddings for efficient similarity search.
+They allow AI systems to retrieve semantically relevant information instead of just keywords.
+Common use cases include semantic search, recommendation systems, and retrieval-augmented generation (RAG).
+Vector databases are optimized for fast nearest neighbor search, enabling scalable AI applications.
+They are used in AI workflows involving embeddings, similarity search, and vector retrieval.

@@ -1,0 +1,2 @@
+Retrieval Augmented Generation combines vector retrieval with language models
+to provide accurate and context-aware responses for user queries.

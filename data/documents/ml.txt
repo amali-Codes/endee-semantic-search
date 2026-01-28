@@ -1,0 +1,12 @@
+Machine Learning is a subset of artificial intelligence that focuses on developing algorithms and 
+statistical models that enable computers to learn from data and improve their performance on tasks 
+without being explicitly programmed. 
+At its core, machine learning uses patterns and insights extracted from training data to make predictions or 
+decisions on new, unseen data. 
+There are three primary paradigms: supervised learning, where models are trained on labeled data to predict 
+outcomes; 
+unsupervised learning, which discovers hidden patterns in unlabeled data; and reinforcement learning, where agents 
+learn optimal behaviors through trial and error with reward signals. 
+Machine learning has become foundational to many modern applications, including recommendation systems, 
+natural language processing, computer vision, fraud detection, and autonomous systems, 
+transforming industries by automating complex tasks and enabling data-driven decision-making at scale.
